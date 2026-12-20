@@ -13,5 +13,9 @@
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
-config.bat
+
 node_modules
+.env
+.env.*
+!.env.example
+!.env.*.example
